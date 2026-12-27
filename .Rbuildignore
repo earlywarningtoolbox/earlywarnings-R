@@ -17,3 +17,6 @@ inst/extras/.RData
 ./.*~
 ./*~
 
+# CRAN submission notes
+^cran-comments\.md$
+
