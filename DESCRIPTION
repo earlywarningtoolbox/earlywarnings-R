@@ -42,6 +42,6 @@ Suggests:
 VignetteBuilder: knitr
 LazyLoad: yes
 Encoding: UTF-8
-URL: http://www.early-warning-signals.org, http://www.vasilisdakos.info
+URL: https://www.early-warning-signals.org/, https://www.vasilisdakos.info/
 License: BSD_2_clause + file LICENSE
 RoxygenNote: 7.2.0
