@@ -35,8 +35,10 @@ Imports:
     lmtest,
     som,
     spam,
-    stats,
-    knitr
+    stats
+Suggests:
+    knitr,
+    rmarkdown
 VignetteBuilder: knitr
 LazyLoad: yes
 Encoding: UTF-8
