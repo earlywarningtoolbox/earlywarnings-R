@@ -18,7 +18,7 @@ Description: The Early-Warning-Signals Toolbox provides methods for estimating
     statistical changes in time series that can be used for identifying nearby
     critical transitions. 
 Depends:
-    R (>= 3.0.2),
+    R (>= 4.2.0),
     ggplot2,
     moments,
     tgp,
