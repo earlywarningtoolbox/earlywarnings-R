@@ -28,9 +28,9 @@ surrogates_ews(
 
 \item{bandwidth}{is the bandwidth used for the Gaussian kernel when gaussian filtering is selected. It is expressed as percentage of the timeseries length (must be numeric between 0 and 100). Alternatively it can be given by the bandwidth selector \code{\link{bw.nrd0}} (Default).}
 
-\item{span}{parameter that controls the degree of smoothing (numeric between 0 and 100, Default 25). see more on loess{stats}}
+\item{span}{parameter that controls the degree of smoothing (numeric between 0 and 100, Default 25). See \code{\link[stats]{loess}}.}
 
-\item{degree}{the degree of polynomial to be used for when loess fitting is applied, normally 1 or 2 (Default). see more on loess{stats}}
+\item{degree}{the degree of polynomial to be used for when loess fitting is applied, normally 1 or 2 (Default). See \code{\link[stats]{loess}}.}
 
 \item{boots}{the number of surrogate data. Default is 100.}
 
